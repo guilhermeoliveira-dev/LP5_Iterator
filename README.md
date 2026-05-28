@@ -1,6 +1,6 @@
-# LP5_Projeto_Base
+# LP5_Iterator
 
-Este projeto visa servir como base para as atividades feitas para a disciplina de Linguagem de Programação 5, que tem como intuito desenvolver padrões de projeto em java, incluindo testes e diagramas de classe como documentação.
+Neste projeto, foi implementado um simples algoritmo que itera por uma série de transações e soma o total das transações com o status "COMPLETED". Para tal, fazemos uso do padrão Iterator.
 
 ## Diagrama de Classe
 
